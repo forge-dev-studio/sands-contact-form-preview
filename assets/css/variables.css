@@ -1,0 +1,56 @@
+:root {
+  /* Colors - Warm Professional Light Theme */
+  --color-bg-body: #F5F1EB;
+  --color-bg-light: #FFFFFF;
+  /* White cards */
+  --color-primary: #2C2C2C;
+  /* Text Headings - dark charcoal */
+  --color-primary-light: #555555;
+  /* Text Secondary */
+  --color-text-main: #3A3A3A;
+  --color-text-light: #777777;
+  --color-text-inverted: #FFFFFF;
+
+  --color-border: #D9D3C7;
+  --color-overlay: rgba(0, 0, 0, 0.6);
+
+  /* Gold/Bronze Gradient Button */
+  --gradient-btn: linear-gradient(180deg, #D4AF37 0%, #C5A028 15%, #B8860B 51%, #8B6508 85%, #6E5006 100%);
+  --color-accent: #B8860B;
+  /* Dark Goldenrod */
+  --color-accent-hover: #8B6508;
+
+  /* Typography */
+  --font-main: 'Roboto', system-ui, -apple-system, sans-serif;
+  /* Body */
+  --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+  /* Headings (Avenir alternative) */
+
+  --line-height-base: 1.6;
+  --line-height-heading: 1.1;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+  --spacing-2xl: 6rem;
+  --container-width: 1200px;
+  --container-padding: 1.5rem;
+
+  /* Shadows (Light Theme) */
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.15);
+
+  /* Globals */
+  --border-radius: 4px;
+  /* Sharper corners often look more "pro" in this style */
+  --header-height: 110px;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Optional: Add dark mode variables here if requested later, 
+     keeping light mode default for "Corporate/Professional" usually better initially. */
+}
